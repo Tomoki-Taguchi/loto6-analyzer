@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11T03:27:14.858059",
+  "last_updated": "2026-12-11T14:22:56.323356",
   "latest_round": 2162,
   "period_labels": [
     {
@@ -3020,7 +3020,7 @@
       },
       "lstm_scores": {
         "1": 0.1301,
-        "2": 0.1395,
+        "2": 0.1396,
         "3": 0.1344,
         "4": 0.1263,
         "5": 0.1373,
@@ -623428,7 +623428,7 @@
     {
       "predicted_round": 2163,
       "data_up_to_round": 2162,
-      "generated_at": "2026-12-11T03:27:14.858059",
+      "generated_at": "2026-12-11T14:22:56.323356",
       "actual": null,
       "verified": false,
       "predictions_by_period": {
