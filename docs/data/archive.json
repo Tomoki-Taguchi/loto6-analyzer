@@ -573064,7 +573064,7 @@
   {
     "predicted_round": 2163,
     "data_up_to_round": 2162,
-    "generated_at": "2026-12-17T05:22:09.915955",
+    "generated_at": "2026-12-17T16:41:01.665916",
     "actual": null,
     "verified": false,
     "predictions_by_period": {
@@ -575064,7 +575064,7 @@
                   "consec": 0.375,
                   "cycle": 1.0,
                   "rf": 0.2985,
-                  "lstm": 0.2224,
+                  "lstm": 0.2225,
                   "random": 0.5548,
                   "pair": 0.0
                 },
